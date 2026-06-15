@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NEXTGEN SOFTWARE — Desarrollo de software a medida</title>
+<meta name="description" content="Desarrollo de software a medida, web, apps móviles e integración de sistemas. Equipo con más de 5 años de experiencia construyendo soluciones digitales confiables."/>
+<!-- Open Graph: así se ve bonito al compartir el link por WhatsApp / redes -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="NEXTGEN SOFTWARE — Desarrollo de software a medida"/>
+<meta property="og:description" content="Soluciones a medida, escalables y a la altura de tu visión."/>
+<meta property="og:image" content="images/logo.png"/>
+<link rel="icon" type="image/png" href="images/logo.png"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#c4c7c8",
+                      "secondary": "#c8c6c5",
+                      "surface": "#131313",
+                      "primary": "#ffffff",
+                      "background": "#000000",
+                      "on-surface": "#e2e2e2",
+                      "surface-container-lowest": "#0e0e0e",
+                      "surface-variant": "#353535",
+                      "on-primary": "#000000",
+                      "on-background": "#e2e2e2"
+              },
+              "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+              "spacing": { "unit": "8px", "margin-desktop": "64px", "container-max": "1440px", "gutter": "24px", "margin-mobile": "20px" },
+              "fontFamily": {
+                      "mono-sm": ["Inter"], "display-lg-mobile": ["Montserrat"], "label-caps": ["Inter"],
+                      "headline-md": ["Montserrat"], "headline-lg": ["Montserrat"], "display-lg": ["Montserrat"],
+                      "body-md": ["Inter"], "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "mono-sm": ["13px", {"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],
+                      "display-lg-mobile": ["40px", {"lineHeight":"48px","letterSpacing":"0.02em","fontWeight":"700"}],
+                      "label-caps": ["12px", {"lineHeight":"16px","letterSpacing":"0.2em","fontWeight":"600"}],
+                      "headline-md": ["24px", {"lineHeight":"32px","letterSpacing":"0.02em","fontWeight":"600"}],
+                      "headline-lg": ["32px", {"lineHeight":"40px","letterSpacing":"0.02em","fontWeight":"600"}],
+                      "display-lg": ["72px", {"lineHeight":"80px","letterSpacing":"0.05em","fontWeight":"700"}],
+                      "body-md": ["16px", {"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"400"}],
+                      "body-lg": ["18px", {"lineHeight":"28px","letterSpacing":"0.01em","fontWeight":"400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { background-color:#000; color:#fff; overflow-x:hidden; }
+        .glass-panel { background:rgba(255,255,255,0.03); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border:1px solid rgba(255,255,255,0.15); }
+        .halftone-bg { background-image:radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px); background-size:20px 20px; }
+        html { scroll-behavior:smooth; }
+        ::-webkit-scrollbar { width:8px; }
+        ::-webkit-scrollbar-track { background:#000; }
+        ::-webkit-scrollbar-thumb { background:#333; border-radius:4px; }
+        ::-webkit-scrollbar-thumb:hover { background:#555; }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+
+<!-- ===== NAV ===== -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl transition-all duration-300">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-md tracking-tighter text-primary" href="#inicio">NEXTGEN SOFTWARE</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#proceso">Proceso</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+<a class="hidden md:inline-flex bg-primary text-on-primary px-6 py-3 hover:bg-gray-200 transition-colors" href="#contacto">Cotiza tu proyecto</a>
+<button id="mobileBtn" aria-label="Abrir menú" class="md:hidden text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings:'FILL' 0;">menu</span>
+</button>
+</div>
+<div class="w-full border-b border-white/15"></div>
+<!-- Menú móvil -->
+<div id="mobileMenu" class="hidden md:hidden bg-surface border-b border-white/15 px-margin-mobile py-4 space-y-4">
+<a class="block text-primary" href="#inicio">Inicio</a>
+<a class="block text-on-surface-variant" href="#servicios">Servicios</a>
+<a class="block text-on-surface-variant" href="#nosotros">Nosotros</a>
+<a class="block text-on-surface-variant" href="#proceso">Proceso</a>
+<a class="block text-on-surface-variant" href="#contacto">Contacto</a>
+<a class="block bg-primary text-on-primary text-center px-6 py-3 mt-2" href="#contacto">Cotiza tu proyecto</a>
+</div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="relative pt-40 pb-32 px-margin-mobile md:px-margin-desktop min-h-screen flex items-center overflow-hidden" id="inicio">
+<div class="absolute inset-0 halftone-bg opacity-20 pointer-events-none"></div>
+<div class="absolute right-[-20%] top-[-10%] w-[80%] h-[120%] bg-gradient-to-l from-white/5 to-transparent blur-[100px] pointer-events-none"></div>
+<div class="max-w-container-max mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center relative z-10">
+<div class="space-y-8 pr-0 lg:pr-12">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight leading-tight">Desarrollamos el software que tu negocio necesita</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Soluciones a medida, escalables y a la altura de tu visión. Más de 5 años transformando ideas en productos digitales.</p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="inline-flex justify-center bg-primary text-on-primary px-8 py-4 hover:bg-gray-200 transition-colors" href="#contacto">Cotiza tu proyecto</a>
+<a class="inline-flex justify-center border border-white/15 text-primary px-8 py-4 hover:bg-white/10 transition-colors" href="#servicios">Ver servicios</a>
+</div>
+</div>
+<div class="relative h-[400px] lg:h-[600px] w-full mt-16 lg:mt-0 flex items-center justify-center">
+<img alt="NEXTGEN SOFTWARE" class="max-w-full max-h-full object-contain opacity-95 mix-blend-screen" src="images/logo.png"/>
+</div>
+</div>
+</section>
+
+<!-- ===== SERVICIOS ===== -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop relative" id="servicios">
+<div class="max-w-container-max mx-auto">
+<div class="mb-16">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Especialidad</h2>
+<p class="font-headline-lg text-headline-lg text-primary">Nuestros Servicios</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">code_blocks</span><h3 class="font-headline-md text-body-lg text-primary mb-3">Software a Medida</h3><p class="text-on-surface-variant text-body-md">Soluciones únicas diseñadas específicamente para resolver los desafíos de tu empresa.</p></div>
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">web</span><h3 class="font-headline-md text-body-lg text-primary mb-3">Web &amp; Apps Web</h3><p class="text-on-surface-variant text-body-md">Plataformas robustas, rápidas y escalables accesibles desde cualquier navegador.</p></div>
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">smartphone</span><h3 class="font-headline-md text-body-lg text-primary mb-3">Apps Móviles</h3><p class="text-on-surface-variant text-body-md">Experiencias nativas e híbridas para iOS y Android de alto rendimiento.</p></div>
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">api</span><h3 class="font-headline-md text-body-lg text-primary mb-3">Integración APIs</h3><p class="text-on-surface-variant text-body-md">Conexión fluida entre sistemas existentes y nuevas arquitecturas tecnológicas.</p></div>
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">database</span><h3 class="font-headline-md text-body-lg text-primary mb-3">ERP/CRM</h3><p class="text-on-surface-variant text-body-md">Implementación y personalización de sistemas para gestión de recursos y clientes.</p></div>
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">update</span><h3 class="font-headline-md text-body-lg text-primary mb-3">Modernización</h3><p class="text-on-surface-variant text-body-md">Actualización de sistemas legados a tecnologías modernas y seguras.</p></div>
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">support_agent</span><h3 class="font-headline-md text-body-lg text-primary mb-3">Soporte Técnico</h3><p class="text-on-surface-variant text-body-md">Mantenimiento continuo y resolución de incidencias para tu infraestructura.</p></div>
+<div class="glass-panel p-8 group hover:bg-white/5 transition-all"><span class="material-symbols-outlined text-4xl text-primary mb-6" style="font-variation-settings:'FILL' 0;">psychology</span><h3 class="font-headline-md text-body-lg text-primary mb-3">Consultoría</h3><p class="text-on-surface-variant text-body-md">Asesoramiento estratégico para alinear la tecnología con tus objetivos de negocio.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ===== NOSOTROS ===== -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="nosotros">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Nosotros</h2>
+<p class="font-headline-lg text-headline-lg text-primary mb-8 leading-tight">Equipo con más de 5 años de experiencia construyendo software confiable.</p>
+<p class="text-on-surface-variant text-body-lg mb-8">En NEXTGEN SOFTWARE, nos apasiona la ingeniería de precisión. No solo escribimos código; diseñamos arquitecturas digitales preparadas para el futuro. Nuestro enfoque se centra en la calidad técnica, la seguridad y el rendimiento impecable.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="glass-panel p-6 text-center border-t-2 border-t-primary"><span class="block font-display-lg text-headline-lg text-primary mb-2">+5</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Años de experiencia</span></div>
+<div class="glass-panel p-6 text-center border-t-2 border-t-primary"><span class="block font-display-lg text-headline-lg text-primary mb-2">100%</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Proyectos a medida</span></div>
+<div class="glass-panel p-6 text-center border-t-2 border-t-primary"><span class="block font-display-lg text-headline-lg text-primary mb-2">24/7</span><span class="font-mono-sm text-mono-sm text-on-surface-variant">Soporte continuo</span></div>
+</div>
+</div>
+</section>
+
+<!-- ===== PROCESO ===== -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop relative" id="proceso">
+<div class="max-w-container-max mx-auto">
+<div class="mb-20 text-center"><h2 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Metodología</h2><p class="font-headline-lg text-headline-lg text-primary">Nuestro Proceso</p></div>
+<div class="relative">
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-[1px] bg-white/10 -translate-y-1/2 z-0"></div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
+<div class="bg-background md:bg-transparent pt-8 md:pt-0 text-center group"><div class="w-16 h-16 mx-auto bg-surface border border-white/20 rounded-full flex items-center justify-center mb-6 group-hover:border-primary transition-colors"><span class="font-mono-sm text-body-lg text-primary">01</span></div><h3 class="font-headline-md text-body-lg text-primary mb-3">Análisis y consultoría</h3><p class="text-on-surface-variant text-sm">Entendemos tus necesidades y definimos los requerimientos técnicos.</p></div>
+<div class="bg-background md:bg-transparent pt-8 md:pt-0 text-center group"><div class="w-16 h-16 mx-auto bg-surface border border-white/20 rounded-full flex items-center justify-center mb-6 group-hover:border-primary transition-colors"><span class="font-mono-sm text-body-lg text-primary">02</span></div><h3 class="font-headline-md text-body-lg text-primary mb-3">Diseño y planificación</h3><p class="text-on-surface-variant text-sm">Arquitectura del sistema, UI/UX y hoja de ruta del proyecto.</p></div>
+<div class="bg-background md:bg-transparent pt-8 md:pt-0 text-center group"><div class="w-16 h-16 mx-auto bg-surface border border-white/20 rounded-full flex items-center justify-center mb-6 group-hover:border-primary transition-colors"><span class="font-mono-sm text-body-lg text-primary">03</span></div><h3 class="font-headline-md text-body-lg text-primary mb-3">Desarrollo y pruebas</h3><p class="text-on-surface-variant text-sm">Programación ágil y testing riguroso de calidad (QA).</p></div>
+<div class="bg-background md:bg-transparent pt-8 md:pt-0 text-center group"><div class="w-16 h-16 mx-auto bg-surface border border-white/20 rounded-full flex items-center justify-center mb-6 group-hover:border-primary transition-colors"><span class="font-mono-sm text-body-lg text-primary">04</span></div><h3 class="font-headline-md text-body-lg text-primary mb-3">Entrega y soporte</h3><p class="text-on-surface-variant text-sm">Despliegue a producción y mantenimiento continuo.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest border-t border-white/10" id="contacto">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Inicia tu proyecto</h2>
+<p class="font-headline-lg text-headline-lg text-primary mb-8">Hablemos de tu próxima gran idea.</p>
+<div class="space-y-8 mt-12">
+<div class="flex items-start space-x-4"><span class="material-symbols-outlined text-on-surface-variant mt-1" style="font-variation-settings:'FILL' 0;">mail</span><div><p class="font-mono-sm text-mono-sm text-on-surface-variant uppercase tracking-wider mb-1">Email</p>
+<!-- ⚠️ CAMBIA por tu correo real -->
+<a class="text-primary hover:underline" href="mailto:contacto@nextgensoftware.pe">contacto@nextgensoftware.pe</a></div></div>
+<div class="flex items-start space-x-4"><span class="material-symbols-outlined text-on-surface-variant mt-1" style="font-variation-settings:'FILL' 0;">call</span><div><p class="font-mono-sm text-mono-sm text-on-surface-variant uppercase tracking-wider mb-1">Teléfono / WhatsApp</p>
+<!-- ⚠️ CAMBIA por tu número real -->
+<a class="text-primary hover:underline" href="tel:+51999999999">+51 999 999 999</a></div></div>
+<div class="flex items-start space-x-4"><span class="material-symbols-outlined text-on-surface-variant mt-1" style="font-variation-settings:'FILL' 0;">location_on</span><div><p class="font-mono-sm text-mono-sm text-on-surface-variant uppercase tracking-wider mb-1">Ubicación</p><p class="text-primary">Lima, Perú</p></div></div>
+</div>
+</div>
+<div class="glass-panel p-8 md:p-12">
+<!-- ⚠️ CAMBIA la action por tu endpoint de Formspree (formspree.io) -->
+<form action="https://formspree.io/f/TU_FORM_ID" method="POST" class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div><label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Nombre</label><input name="nombre" required class="w-full bg-transparent border-b border-white/20 px-0 py-2 text-primary focus:outline-none focus:border-primary focus:ring-0 transition-colors placeholder:text-surface-variant" placeholder="Tu nombre" type="text"/></div>
+<div><label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Empresa</label><input name="empresa" class="w-full bg-transparent border-b border-white/20 px-0 py-2 text-primary focus:outline-none focus:border-primary focus:ring-0 transition-colors placeholder:text-surface-variant" placeholder="Tu empresa" type="text"/></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div><label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Email</label><input name="email" required class="w-full bg-transparent border-b border-white/20 px-0 py-2 text-primary focus:outline-none focus:border-primary focus:ring-0 transition-colors placeholder:text-surface-variant" placeholder="correo@empresa.com" type="email"/></div>
+<div><label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Teléfono</label><input name="telefono" class="w-full bg-transparent border-b border-white/20 px-0 py-2 text-primary focus:outline-none focus:border-primary focus:ring-0 transition-colors placeholder:text-surface-variant" placeholder="+51 ..." type="tel"/></div>
+</div>
+<div><label class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Mensaje</label><textarea name="mensaje" required class="w-full bg-transparent border-b border-white/20 px-0 py-2 text-primary focus:outline-none focus:border-primary focus:ring-0 transition-colors resize-none placeholder:text-surface-variant" placeholder="Cuéntanos sobre tu proyecto..." rows="4"></textarea></div>
+<button class="w-full bg-primary text-on-primary py-4 hover:bg-gray-200 transition-colors mt-4" type="submit">Enviar mensaje</button>
+</form>
+</div>
+</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="w-full bg-surface border-t border-white/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="md:col-span-2"><a class="font-display-lg text-headline-md text-primary block mb-4" href="#inicio">NEXTGEN SOFTWARE</a><p class="text-on-surface-variant text-body-md max-w-sm">Ingeniería de software de precisión para empresas que buscan liderar el futuro digital.</p></div>
+<div><h4 class="font-label-caps text-label-caps text-primary mb-4">Legal</h4><ul class="space-y-3"><li><a class="text-on-surface-variant hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Política de Privacidad</a></li><li><a class="text-on-surface-variant hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Términos de Servicio</a></li></ul></div>
+<div><h4 class="font-label-caps text-label-caps text-primary mb-4">Redes</h4><ul class="space-y-3"><li><a class="text-on-surface-variant hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a></li><li><a class="text-on-surface-variant hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">GitHub</a></li></ul></div>
+</div>
+<div class="border-t border-white/5 px-margin-mobile md:px-margin-desktop py-6 text-center md:text-left"><div class="max-w-container-max mx-auto font-mono-sm text-mono-sm text-on-surface-variant">© 2026 NEXTGEN SOFTWARE. Todos los derechos reservados.</div></div>
+</footer>
+
+<!-- ===== BOTÓN FLOTANTE WHATSAPP (⚠️ CAMBIA el número 51999999999) ===== -->
+<a aria-label="Contactar por WhatsApp" class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:bg-[#1ebe5d] transition-colors flex items-center justify-center group" target="_blank" rel="noopener" href="https://wa.me/51999999999?text=Hola%2C%20vi%20su%20web%20y%20quisiera%20cotizar%20un%20proyecto%20de%20software">
+<svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7 group-hover:scale-110 transition-transform"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.017-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<script>
+  const btn = document.getElementById('mobileBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+</script>
+</body></html>
